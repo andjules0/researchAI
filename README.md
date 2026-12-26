@@ -1,6 +1,6 @@
-# research
+# researchAI
 
-Small language models that aim for more capability with less compute, memory and parameters.
+Alternative efficient architectural research.
 
 | Model | What it is | Shakespeare bpc | Python bpc | Paper |
 |---|---|---|---|---|
