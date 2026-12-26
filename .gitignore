@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.python-version
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Training artifacts (weights are not distributed; see models/.gitignore)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+ckpt/
+checkpoints/
+runs/
+wandb/
+lightning_logs/ 
+
+# Model-specific generated files
+/spacemodel/**/tokenizer.json
+/spacemodel/**/tokenizer_config.json
+/spacemodel/**/train_summary.json
+/spacemodel/**/data/
+/spacemodel/**/pycode/
+/tf-0.1/**/tokenizer.json
+/tf-0.1/**/tokenizer_config.json
+/tf-0.1/**/train_summary.json
+/tf-0.1/**/data/
+/tf-0.1/**/pycode/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
