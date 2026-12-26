@@ -1,6 +1,6 @@
 # researchAI
 
-Alternative efficient architectural research.
+Alternative efficient AI architectural research.
 
 | Model | What it is | Shakespeare bpc | Python bpc | Paper |
 |---|---|---|---|---|
